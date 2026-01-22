@@ -1,0 +1,38 @@
+#root {
+  --helvetica-font: "HelveticaNeue-Light", "HelveticaNeue-Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.leftSideBar {
+  min-height: 98vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: fixed;
+}
+
+.myBtns{
+  position: static;
+}
+
+.tabAutoMargin{
+  margin-bottom: 20px;
+}
+
+@media screen and (max-width: 992px) {
+  .myBtns {
+    top: 96vh;
+    left: 50vw;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    position: fixed;
+  }
+
+  .leftSideBar {
+    min-height: 5vh;
+    position: static;
+  }
+
+  .tabAutoMargin{
+    margin-bottom: 150px;
+  }
+}
