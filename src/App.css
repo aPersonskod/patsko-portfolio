@@ -4,10 +4,10 @@
 
 .leftSideBar {
   min-height: 98vh;
-  display: flex;
+/*  display: flex;
   flex-direction: column;
   justify-content: space-between;
-  position: fixed;
+  position: fixed;*/
 }
 
 .myBtns{
@@ -16,6 +16,12 @@
 
 .tabAutoMargin{
   margin-bottom: 20px;
+}
+
+.logo{
+  height: 8rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
 }
 
 @media screen and (max-width: 992px) {
