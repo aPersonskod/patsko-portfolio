@@ -54,5 +54,27 @@ button:hover {
 .fs21{ font-size: 21px; }
 .fs20{ font-size: 20px; }
 .fs18{ font-size: 18px; }
+.fs16{ font-size: 16px; }
 .fs14{ font-size: 14px; }
+.fw-max { font-weight: 600; }
+.fw-small { font-weight: 200; }
 .color-gray{ color: #9B9B9B;}
+
+/*Art page*/
+.navigation-a {
+  text-decoration: none;
+  color: #383230;
+  cursor: pointer;
+}
+.navigation-a-next{}
+.navigation-a-previous{}
+.navigation-a-top{}
+.navigation-a-next:after{
+  content: "   \1F865";
+}
+.navigation-a-previous:after{
+  content: "   \1F867";
+}
+.navigation-a-top:after{
+  content: "   \1F861";
+}
