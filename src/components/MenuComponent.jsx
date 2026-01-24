@@ -14,9 +14,7 @@ export const MenuComponent = () => {
     };
 
     const getUrlLastSegment = (urlStr) => {
-        const url = new URL(urlStr);
-        const pathname = url.pathname;
-        const segments = pathname.split("/");
+        const segments = urlStr.split("/");
         return segments.filter(segment => segment).at(-1);
     };
     
@@ -27,7 +25,6 @@ export const MenuComponent = () => {
     
     return (
         <>
-            
             <div className='d-flex flex-column'>
             {
                 carousel.menuItems.map((item, i) =>
@@ -73,7 +70,7 @@ export const MenuComponent = () => {
                                             borderBottom: '2px solid #383230',
                                             borderLeft: 'none',
                                             borderRight: 'none',
-                                            color: window.location.pathname === `/patsko-portfolio/${item.path}` ? activeColor : simpleElemColor,
+                                            color: getUrlLastSegment(window.location.pathname) === item.path ? activeColor : simpleElemColor,
                                         }}
                                         onClick={() => {
                                             navigate(`${item.path}`)

@@ -10,6 +10,16 @@
             {header: "Контакты", children: null, path: 'contacts'}
         ];
     }
+    
+    getNextArt(art){
+        let nextIndex = art.index >= this.arts.length ? 1 : art.index + 1;
+        return this.arts[nextIndex - 1];
+    }
+
+    getPreviousArt(art){
+        let previousIndex = art.index <= 1 ? this.arts.length : art.index - 1;
+        return this.arts[previousIndex - 1];
+    }
 }
 
 export class Art{
