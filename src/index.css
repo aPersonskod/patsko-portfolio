@@ -1,5 +1,5 @@
 :root {
-  font-family: "HelveticaNeue-Light", "HelveticaNeue-Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Uni Neue", "UniNeue", sans-serif;
   font-weight: 400;
 
   white-space: nowrap;
@@ -47,9 +47,12 @@ button:hover {
   color: #fff;
   border: 1px solid #1a1a1a;
 }
+.fs44{ font-size: 44px; font-weight: 200;}
 .fs36{ font-size: 36px; }
 .fs32{ font-size: 32px; }
 .fs24{ font-size: 24px; }
 .fs21{ font-size: 21px; }
+.fs20{ font-size: 20px; }
 .fs18{ font-size: 18px; }
+.fs14{ font-size: 14px; }
 .color-gray{ color: #9B9B9B;}

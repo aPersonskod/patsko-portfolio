@@ -12,12 +12,22 @@ export const MenuComponent = () => {
         borderLeft: 'none',
         borderRight: 'none'
     };
+
+    const getUrlLastSegment = (urlStr) => {
+        const url = new URL(urlStr);
+        const pathname = url.pathname;
+        const segments = pathname.split("/");
+        return segments.filter(segment => segment).at(-1);
+    };
     
+    const activeColor = '#DE473C';
+    const simpleElemColor = '#383230';
     const carousel = new Carousel();
     const navigate = useNavigate();
     
     return (
         <>
+            
             <div className='d-flex flex-column'>
             {
                 carousel.menuItems.map((item, i) =>
@@ -44,7 +54,9 @@ export const MenuComponent = () => {
                                 <div key={i + 'div2'} className='d-flex flex-column panel'>
                                     {
                                         item.children.map((art, artI) =>
-                                            <a key={artI + 'art'}
+                                            <a key={artI + 'art'} 
+                                               className='under-accordion' style={{marginBottom: '12px', marginTop: `${artI === 0 ? 12 : 0}px`,
+                                                color: `${window.location.pathname.at(-1) == artI + 1 ? activeColor : simpleElemColor}`}}
                                                onClick={() => navigate(`arts/${art.index}`)}>{art.index} / {art.article}</a>)
                                     }
                                 </div>
@@ -54,7 +66,15 @@ export const MenuComponent = () => {
                             !item.children && 
                             <div>
                                 <button key={i} className='simple-button'
-                                        style={borderStyle}
+                                        style={{
+                                            marginTop: 0,
+                                            marginBottom: -2,
+                                            borderTop: '2px solid #383230',
+                                            borderBottom: '2px solid #383230',
+                                            borderLeft: 'none',
+                                            borderRight: 'none',
+                                            color: window.location.pathname === `/patsko-portfolio/${item.path}` ? activeColor : simpleElemColor,
+                                        }}
                                         onClick={() => {
                                             navigate(`${item.path}`)
                                         }}
@@ -67,6 +87,7 @@ export const MenuComponent = () => {
                 )
             }
             </div>
+            
         </>
     );
 }

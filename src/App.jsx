@@ -8,10 +8,10 @@ function App() {
       <>
           <div className='container'>
               <div className='row'>
-                  <div className='col col-sm-12 col-lg-4'>
+                  <div className='col col-lg-12 col-xl-4'>
                       <LeftSide/>
                   </div>
-                  <div className='col col-sm-12 col-lg-8' style={{minWidth: '420px'}}> {/*bg-body-secondary*/}
+                  <div className='col col-lg-12 col-xl-8' style={{minWidth: '420px'}}> {/*bg-body-secondary*/}
                       <Outlet/>
                   </div>
               </div>

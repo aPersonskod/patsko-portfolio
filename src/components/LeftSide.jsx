@@ -2,10 +2,6 @@
 import {useNavigate} from "react-router";
 import Logo from "../assets/LOGO.svg"
 import '../App.css'
-import '../Accordion.css'
-import {Carousel} from "../Carousel.js";
-import Collapse from 'react-bootstrap/Collapse';
-import Accordion from 'react-bootstrap/Accordion';
 import {MenuComponent} from "./MenuComponent.jsx";
 
 export const LeftSide = () => {
@@ -15,7 +11,6 @@ export const LeftSide = () => {
     const unvisStyle = {display: 'none'};
 
     const [activeIndex, setActiveIndex] = useState(null);
-    const carousel = new Carousel();
     const [open, setOpen] = useState(false);
     const navigate = useNavigate();
     const accordionStyles = {
@@ -99,8 +94,8 @@ export const LeftSide = () => {
                     <img src={Logo} alt='logo' className='logo'/>
                     <div className='d-flex align-items-center'>
                         <div>
-                            <p className='fs32' style={{marginBottom: '-12px'}}>Александра</p>
-                            <p className='fs32'>Пацко</p>
+                            <p className='fs44' style={{marginBottom: '-12px'}}>Александра</p>
+                            <p className='fs44'>Пацко</p>
                         </div>
                     </div>
                 </div>
