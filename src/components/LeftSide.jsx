@@ -13,6 +13,9 @@ export const LeftSide = () => {
     const [activeIndex, setActiveIndex] = useState(null);
     const [open, setOpen] = useState(false);
     const navigate = useNavigate();
+    const imgStyle = {
+        cursor: 'pointer'
+    }
     const accordionStyles = {
         container: {
             fontFamily: 'Arial, sans-serif'
@@ -91,7 +94,7 @@ export const LeftSide = () => {
         <>
             <div className='leftSideBar'>
                 <div className='d-flex flex-row' style={{marginBottom: '30px', marginTop: '60px'}}>
-                    <img src={Logo} alt='logo' className='logo'/>
+                    <img src={Logo} alt='logo' className='logo' style={{cursor: 'pointer'}} onClick={() => {navigate('/patsko-portfolio');}}/>
                     <div className='d-flex align-items-center'>
                         <div>
                             <p className='fs44' style={{marginBottom: '-12px'}}>Александра</p>
