@@ -17,6 +17,9 @@
   margin-right: 1rem;
 }
 
+.adaptive{}
+.hamburger{display:none;}
+
 @media screen and (max-width: 1200px) { /*992*/
   .myBtns {
     top: 96vh;
@@ -34,4 +37,10 @@
   .tabAutoMargin{
     margin-bottom: 150px;
   }
+
+  .adaptive{
+    display: flex;
+    justify-content: space-between;
+  }
+  .hamburger{display:block;}
 }
