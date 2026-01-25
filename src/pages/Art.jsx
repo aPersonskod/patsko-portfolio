@@ -20,7 +20,7 @@ export const Art = () => {
     if (!currentArt) {return <h2>Art not found !!!</h2>}
     return (
         <>
-            <img alt='art' src={require(`../${currentArt.photoUrl}`)} style={{maxWidth: '100%'}}/>
+            <img alt='art' src={currentArt.photoUrl} style={{maxWidth: '100%'}}/>
             <div style={{marginBottom: '20px'}}></div>
             <div className='d-flex justify-content-between'>
                 <p className='fs36'>{currentArt.article}</p>

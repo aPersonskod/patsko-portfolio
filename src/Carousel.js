@@ -11,11 +11,11 @@
         let a4TitleText = 'Изображение мотоциклиста станет отличным украшением для любого интерьера, вдохновляя на новые свершения и напоминая о том, что жизнь – это движение.';
         let a5TitleText = '"Голубая мечта" – Бирюзовый Volkswagen, словно яркий акцент в пейзаже, уверенно расположился у подножия гор, чьи вершины, кажется, пронзают самое небо. Эта сцена – свобода, путешествия и безмятежность.';
         this.arts = [
-            new Art(1, "Лазурный Porsche", "15 000₽", 'assets/a1.png', '2024 год', 'Холст, масло', '50х60см', a1Title, a1TitleText),
-            new Art(2, "Черная BMW", "продано", 'assets/a2.png', '2024 год', 'Холст, масло', '80х60см', a2Title, a2TitleText),
-            new Art(3, "Красная Lamborghini", "13 000₽", 'assets/a3.png', '2024 год', 'Холст, масло', '80х60см', a3Title, a3TitleText),
-            new Art(4, "Питбайкер", "продано", 'assets/a4.png', '2025 год', 'Procreate', '5х4', a4Title, a4TitleText),
-            new Art(5, "Голубая мечта", "13 000₽", 'assets/a5.png', '2023 год', 'Холст, масло', '80х60см', a5Title, a5TitleText)
+            new Art(1, "Лазурный Porsche", "15 000₽",    require('./assets/a1.png'), '2024 год', 'Холст, масло', '50х60см', a1Title, a1TitleText),
+            new Art(2, "Черная BMW", "продано", require('./assets/a2.png'), '2024 год', 'Холст, масло', '80х60см', a2Title, a2TitleText),
+            new Art(3, "Красная Lamborghini", "13 000₽", require('./assets/a3.png'), '2024 год', 'Холст, масло', '80х60см', a3Title, a3TitleText),
+            new Art(4, "Питбайкер", "продано", require('./assets/a4.png'), '2025 год', 'Procreate', '5х4', a4Title, a4TitleText),
+            new Art(5, "Голубая мечта", "13 000₽", require('./assets/a5.png'), '2023 год', 'Холст, масло', '80х60см', a5Title, a5TitleText)
         ];
         this.menuItems = [
             {header: "О себе", children: null, path: 'about'},
