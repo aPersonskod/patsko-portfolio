@@ -54,7 +54,7 @@
 }
 
 .active:after {
-    content: "\1F781";
+    content: "\1F783";
 }
 
 .panel {
