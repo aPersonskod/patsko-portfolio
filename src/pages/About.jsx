@@ -5,7 +5,7 @@
             <p className='fs16' style={{color: '#DE473C'}}>О СЕБЕ</p>
             <div style={{marginBottom: '40px'}}></div>
             <div>
-                <img src='/self.png' alt='self' style={{width: '50%', float: 'right', marginLeft: '10px'}}/>
+                <img src={require('../assets/self.png')} alt='self' style={{width: '50%', float: 'right', marginLeft: '10px'}}/>
                 <p className='fs20 fw-small'>Здравствуйте! Меня зовут Александра Пацко. Я художница и дизайнер,
                     и для меня
                     творчество – это не просто работа, это образ жизни, способ выразить себя и принести красоту
