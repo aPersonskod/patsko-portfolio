@@ -47,10 +47,10 @@ button:hover {
   color: #fff;
   border: 1px solid #1a1a1a;
 }
-.fs44{ font-size: 44px; font-weight: 200;}
+.fs44{ font-size: 2.75rem; font-weight: 200;}
 .fs36{ font-size: 36px; }
 .fs32{ font-size: 32px; }
-.fs24{ font-size: 24px; }
+.fs24{ font-size: 1.5rem; }
 .fs21{ font-size: 21px; }
 .fs20{ font-size: 20px; }
 .fs18{ font-size: 18px; }

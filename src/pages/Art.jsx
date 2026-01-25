@@ -45,7 +45,7 @@ export const Art = () => {
             <p className='fs24'>{currentArt.title}</p>
             <p className='fs20 fw-small'>{currentArt.titleText}</p>
             <div style={{marginBottom: '100px'}}></div>
-            <div className='d-flex justify-content-between'>
+            <div className='d-flex justify-content-between flex-wrap'>
                 <a className='fs24 navigation-a-previous navigation-a' style={{textDecoration: 'none', color: '#383230'}}
                    onClick={() => navigate(`/patsko-portfolio/arts/${carousel.getPreviousArt(currentArt).index}`)}>Предыдущая работа</a>
                 <a className='fs24 navigation-a-next navigation-a' style={{textDecoration: 'none', color: '#383230'}}
