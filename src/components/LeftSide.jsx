@@ -21,7 +21,7 @@ export const LeftSide = () => {
             <div className='leftSideBar'>
                 <div className='adaptive'>
                     <div className='d-flex flex-row' style={{marginBottom: '30px', marginTop: '60px'}}>
-                        <img src={Logo} alt='logo' className='logo' style={{cursor: 'pointer'}} onClick={() => {navigate('/patsko-portfolio');}}/>
+                        <img src={Logo} alt='logo' className='logo' onClick={() => {navigate('/patsko-portfolio');}}/>
                         <div className='d-flex align-items-center'>
                             <div>
                                 <p className='fs44' style={{marginBottom: '-12px'}}>Александра</p>
